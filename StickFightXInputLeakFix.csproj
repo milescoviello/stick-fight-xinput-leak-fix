@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <AssemblyName>StickFightXInputLeakFix</AssemblyName>
+    <RootNamespace>StickFightXInputLeakFix</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- BepInEx 5 + HarmonyX from a BepInEx install (BepInEx/core); UnityEngine from the game. Not redistributed. -->
+    <Reference Include="BepInEx"><HintPath>$(RefsDir)BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(RefsDir)0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(RefsDir)UnityEngine.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <PropertyGroup>
+    <RefsDir Condition="'$(RefsDir)' == ''">refs/</RefsDir>
+  </PropertyGroup>
+</Project>
