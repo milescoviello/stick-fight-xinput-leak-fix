@@ -40,7 +40,7 @@ For a normal play session this is small: an extra 100 MB or so after a few hours
 ## Install
 
 1. Install BepInEx 5 into the game folder (the x64 build for the current Steam version of the game).
-2. Download `StickFightXInputLeakFix.dll` from the [latest release](../../releases/latest) and put it in `BepInEx/plugins`.
+2. Download `StickFightXInputLeakFix.dll` from the [latest release](../../releases/latest) (its SHA-256 is in the release notes) and put it in `BepInEx/plugins`.
 3. On Linux (Proton), set the game's launch options to `WINEDLLOVERRIDES="winhttp=n,b" %command%` so BepInEx loads.
 
 `BepInEx/LogOutput.log` then shows:
